@@ -3,6 +3,7 @@ class addition {
         int a = 10;
         int b = 20;
         int sum = a + b;
+        int sum = a - b;
         system.out.println("sum =" + sum);
         system.out.println("sum =" + sum);
 
